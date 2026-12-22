@@ -1,0 +1,7 @@
+{
+  "D1_02_historical_source_sha256": "510e4cb6064e40475bbf96e06835adb94141dc47080f15bb1750f9dfb9ff37a4",
+  "H3_02_historical_source_sha256": "64ca37233021a7954b79c5cd1acec0a319c914a12231c8f127882df8f5b5c856",
+  "D1_01_historical_source_sha256": "dd951825a225edf5d728abba738e9000f72e7d0ed54663561fcdb3efa835fcc0",
+  "primary_source_archive_sha256": "1b80f13a5cc7ac1cc94fe2f21e546e69b18e88196209838af312af1096ca41fc",
+  "D1_02_portability_changes": "relative paths; minimal aligned manifest; checks for the 3 published feature inputs; fold subset; no private historical files; same fit/score and OOF/checkpoint loop"
+}

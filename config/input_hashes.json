@@ -1,0 +1,7 @@
+{
+  "data/apk_manifest.csv": "c8d0dabf0a1860b2a9eed7f3def85175d8cf2678190d7b8c67882deda0a46934",
+  "data/fold_assignments.npz": "72f0e58c23b1214de2ad3e0501a8d6b3aa4361747e74273c0d2561db4233f2ba",
+  "data/feature_manifest.csv": "d5b19b79999011cb89377b18c80de86c94e11f7094c3fd8358f4bdf025a03f92",
+  "data/group_protocol.json": "b11b17004508aa5dd8dd68c1149d35c11a8a20befbcffeeec414552713933667",
+  "config/model_config.json": "8f204a7e94bf242e9f4b3c61dbf3582c12946e0aebc1937191cd05adebc25aa0"
+}

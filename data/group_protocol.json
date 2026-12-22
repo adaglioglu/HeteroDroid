@@ -1,0 +1,30 @@
+{
+  "dataset_sha256": "9984075dbae0e95e452e2cd1023e4f7f22d8084b3addb53c1ba7a83cf1e5c150",
+  "grouping": "connected components of exact raw text OR package name OR joint active token sequence pair + exact corrected Risk for any of 25 backbone pairs",
+  "group_summary": {
+    "groups": 4119,
+    "largest_group": 374,
+    "mixed_label_groups": 1,
+    "repeated_groups": 727,
+    "rows_in_mixed_groups": 8,
+    "rows_in_repeated_groups": 5602,
+    "singleton_groups": 3392
+  },
+  "historical_tokenizer_revision_verified": false,
+  "primary_seed": 42,
+  "sensitivity_seeds": [
+    101,
+    202
+  ],
+  "n_splits": 5,
+  "splitter": "StratifiedGroupKFold(shuffle=True)",
+  "assignment_semantics": "Global CSV order; values 1..5 denote validation/test fold, 0 denotes excluded rows for inner/subinner. For outer o: inner>0 and inner!=i is fit, inner==i validation. Subinner excludes both outer test and inner validation.",
+  "included_assignments": "15 outer and 75 inner checks; subinner and conditional assignments are outside this fixed-model release scope",
+  "historical_full_audit_checks": {
+    "all_splits_both_classes": true,
+    "inner": 75,
+    "outer": 15,
+    "subinner": 375,
+    "zero_overlap_all_constraints": true
+  }
+}

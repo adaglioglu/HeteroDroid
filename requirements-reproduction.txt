@@ -1,0 +1,6 @@
+# Versions recorded in original seed-42 protocol; unrecorded packages are unpinned.
+# Original Python: 3.13.18
+numpy==2.4.6
+scikit-learn==1.6.1
+xgboost==3.4.1
+pandas

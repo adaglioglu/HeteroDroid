@@ -1,8 +1,6 @@
 # HeteroDroid
 
-**Author-review candidate (not a public release).**
-
-Research code and processed evaluation inputs for the fixed HeteroDroid model
+Research code and evaluation protocol for the fixed HeteroDroid model
 reported in the revised manuscript. The model combines three static views:
 
 * Permissions: Qwen2.5-1.5B-Instruct embeddings and XGBoost.
@@ -18,13 +16,18 @@ filename hash as an independently confirmed APK identity in either case.
 
 ## Reproduce the fixed-model evaluation
 
-Use Python and the packages listed in `requirements.txt`. For the versions
-recorded in the original run, consult `config/environment.json` and
-`requirements-reproduction.txt` if included with the feature bundle.
+For the software versions recorded in the original run, consult
+`config/environment.json` and `requirements-reproduction.txt`.
 
 ```bash
-python -m pip install -r requirements.txt
+python -m pip install -r requirements-reproduction.txt
 python src/evaluate.py --verify-only
+```
+
+The model evaluation command below requires the three original frozen feature
+matrices, which are not included in the current repository.
+
+```bash
 python src/evaluate.py --seed 42
 ```
 
@@ -68,20 +71,31 @@ serialization artifacts. The fixed-model evaluation is based on the frozen
 matrices, not freshly regenerated embeddings.
 
 The APK identifiers, labels, group assignments and frozen folds are described
-in `data/README.md`. The only model input arrays in scope are the Permission,
-API and Risk matrices. No APK binaries, pretrained model weights, private
-notebooks, credentials, raw analysis JSON, private archive or unrelated
-comparison scripts are intended for this release. The repository scope is
+in `data/README.md`. The dimensions and SHA-256 checksums of the three original model input
+matrices (Permission, API and Risk) are provided in
+`data/feature_manifest.csv`. The matrices themselves are not included in the
+current repository. No original APK binaries, pretrained model weights,
+private notebooks, credentials, raw analysis JSON or unrelated comparison
+scripts are distributed. The repository scope is
 the proposed fixed model; separate sensitivity and comparison experiments
 in the article are not independently reproduced by this repository.
 
-## Distribution
+## Data Availability
 
-Original APKs were obtained from AndroZoo (https://androzoo.uni.lu/).
-Acquire APKs independently using the provider's access process. Do not
-redistribute APK binaries. Any feature-data publication is subject to the
-applicable source-data terms and explicit author/institutional approval.
-The underlying pretrained model licenses remain applicable. Code and data
-licenses must be approved before this candidate is made public.
+The original APK samples were obtained from AndroZoo (https://androzoo.uni.lu/)
+and may be acquired independently through the provider's access process.
+No original APK files are redistributed. AndroZoo restricts redistribution
+of its data without explicit consent; the application of this restriction
+to derived numerical feature matrices is not explicitly addressed. Public
+release of the original feature matrices is therefore deferred pending
+clarification and authorization where applicable. The underlying pretrained
+model licenses remain applicable.
 
-Citation information will be completed with the final manuscript metadata.
+The available files support inspection of the proposed method and verification
+of the evaluation protocol. Exact numerical reproduction additionally requires
+access to the original frozen feature matrices.
+
+## Citation
+
+Bibliographic information will be updated upon publication of the associated
+manuscript.
